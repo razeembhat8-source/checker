@@ -231,5 +231,5 @@ class ThreadedProxyChecker:
         self.application.run_polling()
 
 if __name__ == '__main__':
-    bot = ThreadedProxyChecker("7986010404:AAGIhL3G03K8MinVzyakEpyXdu-W15NdMso")
+    bot = ThreadedProxyChecker("7419641777:AAHbaAGykgHatdNz5E06jUQnhhbN7l85yww")
     bot.run()
